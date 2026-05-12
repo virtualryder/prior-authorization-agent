@@ -1,0 +1,69 @@
+{
+  "_comment": "Pre-built therapy requests that map each patient chart to its target policy. Loadable from the Streamlit UI for quick demo runs.",
+  "samples": [
+    {
+      "id": "sample_xelodix",
+      "label": "Oncology — Xelodix (clean approval expected)",
+      "request": {
+        "therapy_name": "Xelodix (xelocapine) oral",
+        "therapy_codes": ["J9999"],
+        "dose": "1000 mg/m^2 BID",
+        "frequency": "Days 1-14 of a 21-day cycle",
+        "duration": "6 cycles, with restaging imaging at cycle 3 and 6",
+        "indication": "Metastatic colorectal adenocarcinoma",
+        "indication_codes": ["C18.7", "C78.7"],
+        "patient_id": "MRN-100001",
+        "payer_id": "horizon_health_xelodix",
+        "prescribing_provider": "Dr. P. Singh, MD — Hematology/Oncology — NPI 1234567890",
+        "clinical_rationale": "Second-line therapy after progression on first-line FOLFOX. Performance status ECOG 1, hepatic function preserved, KRAS G12D mutation documented."
+      },
+      "expected_outcome": "All required criteria + one alternative C5a met. Ready to draft. Letter approved by clinician HITL, delivered as .docx."
+    },
+    {
+      "id": "sample_mri",
+      "label": "Imaging — MRI brain (criterion C2 not met)",
+      "request": {
+        "therapy_name": "MRI brain with and without IV contrast",
+        "therapy_codes": ["70553"],
+        "indication": "New persistent headache + transient neurologic symptom — workup",
+        "indication_codes": ["R51.9", "G45.9"],
+        "patient_id": "MRN-100002",
+        "payer_id": "unity_blue_brain_mri",
+        "prescribing_provider": "Dr. M. Kapoor, MD — Neurology",
+        "clinical_rationale": "Evaluate for demyelinating disease vs ischemic vs structural lesion given new persistent headaches and transient right-sided numbness."
+      },
+      "expected_outcome": "Criterion C2 (prior CT or documented contraindication) is NOT met — chart shows no prior CT and no documented contraindication. Decision gate routes to clinician review."
+    },
+    {
+      "id": "sample_plaquemab",
+      "label": "Specialty biologic — Plaquemab (partial criteria)",
+      "request": {
+        "therapy_name": "Plaquemab",
+        "therapy_codes": ["J9999"],
+        "dose": "100 mg SC at weeks 0, 4, then every 8 weeks",
+        "indication": "Moderate-to-severe chronic plaque psoriasis",
+        "indication_codes": ["L40.0"],
+        "patient_id": "MRN-100003",
+        "payer_id": "meridian_specialty_plaquemab",
+        "prescribing_provider": "Dr. T. Okwu, MD — Dermatology",
+        "clinical_rationale": "BSA 14%, PASI 16, prior methotrexate failure for inefficacy. TB and hepatitis screening current."
+      },
+      "expected_outcome": "BSA, PASI, TB screening — met. Criterion C4 (two failed systemic therapies) is PARTIAL — only methotrexate documented. Decision gate routes to clinician review to add a second therapy or appeal pathway."
+    },
+    {
+      "id": "sample_cpap",
+      "label": "DME — CPAP (alternative pathway met)",
+      "request": {
+        "therapy_name": "CPAP device with humidifier",
+        "therapy_codes": ["E0601", "A7034", "A7035", "A7037"],
+        "indication": "Obstructive sleep apnea with qualifying comorbidity",
+        "indication_codes": ["G47.33"],
+        "patient_id": "MRN-100004",
+        "payer_id": "apex_health_cpap",
+        "prescribing_provider": "Dr. R. Castillo, MD — Sleep Medicine",
+        "clinical_rationale": "Mild OSA with documented hypertension and excessive daytime sleepiness — qualifies under Pathway B of Apex policy."
+      },
+      "expected_outcome": "Pathway A (AHI ≥ 15) not met; agent correctly identifies Pathway B with AHI 8 + documented hypertension comorbidity. Ready to draft."
+    }
+  ]
+}

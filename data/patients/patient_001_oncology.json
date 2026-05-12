@@ -1,0 +1,146 @@
+{
+  "_comment": "Synthetic patient chart. All identifiers, dates, and clinical findings are fabricated for portfolio demonstration. Patient 001 — clean-approval scenario for Xelodix PA.",
+  "patient": {
+    "patient_id": "MRN-100001",
+    "name": "Jordan Reyes",
+    "date_of_birth": "1962-04-18",
+    "sex": "female",
+    "weight_kg": 68.0,
+    "height_cm": 165.0,
+    "insurance_plan": "Horizon Health Plan PPO",
+    "insurance_id": "HHP-MEMBER-77781"
+  },
+  "conditions": [
+    {
+      "entry_id": "COND-001",
+      "icd10": "C18.7",
+      "description": "Malignant neoplasm of sigmoid colon, with documented hepatic metastasis (C78.7)",
+      "onset_date": "2025-08-14",
+      "status": "active"
+    },
+    {
+      "entry_id": "COND-002",
+      "icd10": "C78.7",
+      "description": "Secondary malignant neoplasm of liver — biopsy-confirmed metastatic disease from primary colorectal adenocarcinoma",
+      "onset_date": "2025-09-02",
+      "status": "active"
+    },
+    {
+      "entry_id": "COND-003",
+      "icd10": "I10",
+      "description": "Essential hypertension, well-controlled on lisinopril",
+      "onset_date": "2018-06-12",
+      "status": "active"
+    }
+  ],
+  "labs": [
+    {
+      "entry_id": "LAB-001",
+      "loinc": "1751-7",
+      "test_name": "Albumin",
+      "value": 3.8,
+      "units": "g/dL",
+      "reference_range": "3.5-5.0",
+      "flag": "normal",
+      "collected_date": "2026-05-01"
+    },
+    {
+      "entry_id": "LAB-002",
+      "loinc": "1975-2",
+      "test_name": "Total bilirubin",
+      "value": 0.9,
+      "units": "mg/dL",
+      "reference_range": "0.3-1.2",
+      "flag": "normal",
+      "collected_date": "2026-05-01"
+    },
+    {
+      "entry_id": "LAB-003",
+      "loinc": "1742-6",
+      "test_name": "ALT",
+      "value": 38,
+      "units": "U/L",
+      "reference_range": "7-56",
+      "flag": "normal",
+      "collected_date": "2026-05-01"
+    },
+    {
+      "entry_id": "LAB-004",
+      "loinc": "1920-8",
+      "test_name": "AST",
+      "value": 42,
+      "units": "U/L",
+      "reference_range": "10-40",
+      "flag": "high",
+      "collected_date": "2026-05-01",
+      "notes": "Mildly elevated; not at 5x ULN threshold"
+    },
+    {
+      "entry_id": "LAB-005",
+      "test_name": "KRAS mutation testing — tumor tissue NGS panel",
+      "value": "KRAS G12D mutation detected; NRAS wild-type; BRAF wild-type",
+      "collected_date": "2025-09-15",
+      "flag": "abnormal",
+      "notes": "Molecular pathology: positive for KRAS G12D, which informs eligibility for downstream targeted therapy"
+    }
+  ],
+  "medications": [
+    {
+      "entry_id": "MED-001",
+      "name": "FOLFOX (oxaliplatin + leucovorin + 5-FU)",
+      "dose": "Standard 2-week cycle",
+      "frequency": "Q2 weeks",
+      "start_date": "2025-09-25",
+      "end_date": "2026-04-10",
+      "discontinuation_reason": "inefficacy",
+      "indication": "First-line chemotherapy for metastatic colorectal adenocarcinoma — progression on therapy"
+    },
+    {
+      "entry_id": "MED-002",
+      "name": "Lisinopril",
+      "dose": "10 mg",
+      "frequency": "Daily",
+      "start_date": "2018-06-12",
+      "indication": "Essential hypertension"
+    }
+  ],
+  "procedures": [
+    {
+      "entry_id": "PROC-001",
+      "name": "Sigmoidoscopy with biopsy",
+      "performed_date": "2025-08-14",
+      "outcome": "Mass biopsied — adenocarcinoma confirmed on pathology"
+    },
+    {
+      "entry_id": "PROC-002",
+      "name": "Liver biopsy",
+      "performed_date": "2025-09-02",
+      "outcome": "Confirmed metastatic adenocarcinoma consistent with colorectal primary"
+    },
+    {
+      "entry_id": "PROC-003",
+      "name": "CT chest/abdomen/pelvis with contrast — restaging",
+      "performed_date": "2026-04-05",
+      "outcome": "Progressive disease: new hepatic lesions, growth of existing lesions on FOLFOX"
+    }
+  ],
+  "observations": [
+    {
+      "entry_id": "OBS-001",
+      "name": "ECOG Performance Status",
+      "value": 1,
+      "observed_date": "2026-04-22",
+      "notes": "Symptomatic but ambulatory and able to carry out light work"
+    }
+  ],
+  "allergies": [],
+  "clinical_notes": [
+    {
+      "entry_id": "NOTE-001",
+      "author": "Dr. P. Singh, Hematology/Oncology",
+      "date": "2026-05-05",
+      "note_type": "consult",
+      "text": "Patient is a 63-year-old female with metastatic colorectal adenocarcinoma (sigmoid primary, hepatic mets). Status post 12 cycles FOLFOX with progression on restaging imaging 2026-04-05. ECOG 1. Tumor molecular profile: KRAS G12D mutant, NRAS/BRAF wild-type. LFTs essentially normal (AST mildly elevated but well under 5x ULN). I am requesting second-line therapy with oral Xelodix (xelocapine) given progression on FOLFOX and her good performance status. Discussed risks/benefits with patient and family. Patient consents."
+    }
+  ]
+}

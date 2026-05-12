@@ -1,0 +1,110 @@
+{
+  "_comment": "Synthetic patient chart. All identifiers and findings are fabricated. Patient 003 — Plaquemab biologic PA where ONE required criterion is partially met (only ONE failed systemic therapy documented, policy requires TWO). Agent should produce a 'partial' evidence map and route to clinician review.",
+  "patient": {
+    "patient_id": "MRN-100003",
+    "name": "Aria Liang",
+    "date_of_birth": "1990-02-10",
+    "sex": "female",
+    "weight_kg": 64.0,
+    "height_cm": 167.0,
+    "insurance_plan": "Meridian Specialty Plan HMO",
+    "insurance_id": "MSP-MEMBER-55501"
+  },
+  "conditions": [
+    {
+      "entry_id": "COND-001",
+      "icd10": "L40.0",
+      "description": "Chronic plaque psoriasis — moderate-to-severe, dermatologist-diagnosed",
+      "onset_date": "2019-06-08",
+      "status": "active"
+    }
+  ],
+  "labs": [
+    {
+      "entry_id": "LAB-001",
+      "test_name": "QuantiFERON-TB Gold",
+      "value": "Non-reactive",
+      "flag": "normal",
+      "collected_date": "2026-02-12",
+      "notes": "No evidence of latent TB infection"
+    },
+    {
+      "entry_id": "LAB-002",
+      "test_name": "Hepatitis B surface antigen",
+      "value": "Non-reactive",
+      "flag": "normal",
+      "collected_date": "2026-02-12"
+    },
+    {
+      "entry_id": "LAB-003",
+      "test_name": "Hepatitis C antibody",
+      "value": "Non-reactive",
+      "flag": "normal",
+      "collected_date": "2026-02-12"
+    },
+    {
+      "entry_id": "LAB-004",
+      "test_name": "Complete blood count — WBC",
+      "value": 7.2,
+      "units": "x10^9/L",
+      "reference_range": "4.0-11.0",
+      "flag": "normal",
+      "collected_date": "2026-02-12"
+    }
+  ],
+  "medications": [
+    {
+      "entry_id": "MED-001",
+      "name": "Methotrexate",
+      "dose": "15 mg",
+      "frequency": "Weekly",
+      "start_date": "2023-09-01",
+      "end_date": "2024-02-15",
+      "discontinuation_reason": "inefficacy",
+      "indication": "Plaque psoriasis — inadequate response after 5.5 months of treatment"
+    },
+    {
+      "entry_id": "MED-002",
+      "name": "Topical clobetasol 0.05% + topical calcipotriene",
+      "dose": "Apply BID",
+      "frequency": "BID",
+      "start_date": "2019-06-15",
+      "indication": "Plaque psoriasis — chronic maintenance, inadequate as sole therapy"
+    }
+  ],
+  "procedures": [],
+  "observations": [
+    {
+      "entry_id": "OBS-001",
+      "name": "Body Surface Area (BSA) — psoriasis involvement",
+      "value": 14,
+      "units": "%",
+      "observed_date": "2026-04-10",
+      "notes": "Plaque distribution: scalp, elbows, knees, lower back. Photodocumented."
+    },
+    {
+      "entry_id": "OBS-002",
+      "name": "PASI score",
+      "value": 16,
+      "observed_date": "2026-04-10",
+      "notes": "Moderate-to-severe disease activity"
+    }
+  ],
+  "allergies": [
+    {
+      "entry_id": "ALL-001",
+      "substance": "Sulfa drugs",
+      "reaction": "Rash",
+      "severity": "mild"
+    }
+  ],
+  "clinical_notes": [
+    {
+      "entry_id": "NOTE-001",
+      "author": "Dr. T. Okwu, Dermatology",
+      "date": "2026-04-10",
+      "note_type": "progress",
+      "text": "36yo female with chronic plaque psoriasis since 2019. BSA 14%, PASI 16, with involvement of scalp, elbows, knees, and lower back. Patient previously tried methotrexate 15mg weekly for 5.5 months in 2023-2024 with inadequate response, discontinued for inefficacy. Topical clobetasol + calcipotriene continues with insufficient control. TB and hepatitis screening negative. Plan: pursue biologic therapy with Plaquemab. Patient is on maintenance topicals only at present; we have not trialed a second systemic agent prior to biologic."
+    }
+  ]
+}

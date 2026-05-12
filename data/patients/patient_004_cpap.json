@@ -1,0 +1,108 @@
+{
+  "_comment": "Synthetic patient chart. All identifiers and findings are fabricated. Patient 004 — CPAP DME PA scenario where standard AHI threshold (≥15) is NOT met (AHI is 8) but the alternative qualifying-comorbidity pathway IS satisfied (documented hypertension). Agent should identify the Pathway B route and approve.",
+  "patient": {
+    "patient_id": "MRN-100004",
+    "name": "Marcus DePalma",
+    "date_of_birth": "1965-09-03",
+    "sex": "male",
+    "weight_kg": 96.0,
+    "height_cm": 175.0,
+    "insurance_plan": "Apex Health PPO",
+    "insurance_id": "APX-MEMBER-91021"
+  },
+  "conditions": [
+    {
+      "entry_id": "COND-001",
+      "icd10": "G47.33",
+      "description": "Obstructive sleep apnea, mild — newly diagnosed",
+      "onset_date": "2026-04-29",
+      "status": "active"
+    },
+    {
+      "entry_id": "COND-002",
+      "icd10": "I10",
+      "description": "Essential hypertension — diagnosed 2022; on amlodipine and lisinopril",
+      "onset_date": "2022-03-14",
+      "status": "active"
+    },
+    {
+      "entry_id": "COND-003",
+      "icd10": "E66.9",
+      "description": "Obesity, unspecified — BMI 31.3",
+      "onset_date": "2020-01-10",
+      "status": "active"
+    }
+  ],
+  "labs": [
+    {
+      "entry_id": "LAB-001",
+      "test_name": "HbA1c",
+      "value": 5.8,
+      "units": "%",
+      "reference_range": "<5.7 normal; 5.7-6.4 prediabetes",
+      "flag": "high",
+      "collected_date": "2026-03-15"
+    }
+  ],
+  "medications": [
+    {
+      "entry_id": "MED-001",
+      "name": "Amlodipine",
+      "dose": "10 mg",
+      "frequency": "Daily",
+      "start_date": "2022-03-14",
+      "indication": "Hypertension"
+    },
+    {
+      "entry_id": "MED-002",
+      "name": "Lisinopril",
+      "dose": "20 mg",
+      "frequency": "Daily",
+      "start_date": "2022-08-01",
+      "indication": "Hypertension"
+    }
+  ],
+  "procedures": [
+    {
+      "entry_id": "PROC-001",
+      "name": "Home Sleep Apnea Test (HSAT)",
+      "performed_date": "2026-04-29",
+      "outcome": "AHI 8 events/hr; oxygen nadir 88%; consistent with mild OSA. Interpretation by sleep medicine: CPAP recommended in context of documented hypertension and obesity per Apex DME policy Pathway B."
+    }
+  ],
+  "observations": [
+    {
+      "entry_id": "OBS-001",
+      "name": "Epworth Sleepiness Scale",
+      "value": 13,
+      "observed_date": "2026-04-20",
+      "notes": "Elevated; consistent with excessive daytime sleepiness"
+    },
+    {
+      "entry_id": "OBS-002",
+      "name": "Office blood pressure",
+      "value": "152/94",
+      "units": "mmHg",
+      "observed_date": "2026-04-20",
+      "notes": "Elevated despite two-agent therapy"
+    },
+    {
+      "entry_id": "OBS-003",
+      "name": "Office blood pressure",
+      "value": "146/92",
+      "units": "mmHg",
+      "observed_date": "2026-03-15",
+      "notes": "Repeatedly elevated readings"
+    }
+  ],
+  "allergies": [],
+  "clinical_notes": [
+    {
+      "entry_id": "NOTE-001",
+      "author": "Dr. R. Castillo, Sleep Medicine",
+      "date": "2026-05-10",
+      "note_type": "consult",
+      "text": "60yo male with newly diagnosed mild OSA (AHI 8 on HSAT 2026-04-29), elevated ESS of 13 consistent with daytime sleepiness, and longstanding hypertension on two-agent therapy with persistently elevated BPs. Discussed weight management, sleep hygiene, and alcohol avoidance — patient receptive. Per Apex Health DME policy APX-DME-0033, this patient qualifies under Pathway B given AHI 5-14 with qualifying comorbidity (hypertension). Plan: initiate CPAP with humidifier; arrange mask fitting; follow-up in 3 months."
+    }
+  ]
+}
